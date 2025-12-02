@@ -1,0 +1,231 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: LojaGR
+meta:
+  id: wrk_9b1676f68c6f4099a771fadb5832e92a
+  created: 1764072894644
+  modified: 1764072894644
+  description: ""
+collection:
+  - name: Cliente
+    meta:
+      id: fld_359f7874c06049a495c4c39a08f12f65
+      created: 1764072991298
+      modified: 1764072991298
+      sortKey: -1764072991298
+      description: ""
+    children:
+      - url: http://localhost:8081/cliente
+        name: Deletar
+        meta:
+          id: req_1d19ae607f8347a28b9b10fa1ab5bd8b
+          created: 1764073292645
+          modified: 1764073470120
+          isPrivate: false
+          description: ""
+          sortKey: -1764073292645
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/cliente
+        name: Atualizar
+        meta:
+          id: req_5e7ba1deb419494d9cb1f67c509762d3
+          created: 1764073296449
+          modified: 1764073467334
+          isPrivate: false
+          description: ""
+          sortKey: -1764073296449
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes
+        name: Cadastrar
+        meta:
+          id: req_95411f3709424aa686a6488af0937d34
+          created: 1764073299335
+          modified: 1764700059160
+          isPrivate: false
+          description: ""
+          sortKey: -1764073299335
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            
+            {
+              "nomeCliente": "Maria Oliveira",
+              "cpfCliente": 12345678912,
+              "telefoneCliente": "19987654321",
+            	"email": "maria@boa.com",
+            	"logradouro": "area G",
+            	"numero": 510,
+            	"bairro": "flores",
+            	"cidade": "floresta",
+            	"estado": "São Paulo",
+            	"cep": 1234567
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/cliente
+        name: Listar
+        meta:
+          id: req_eb3464da34164464b8dc17994fa8db7d
+          created: 1764073302136
+          modified: 1764073462463
+          isPrivate: false
+          description: ""
+          sortKey: -1764073302136
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Pedido
+    meta:
+      id: fld_fd318fd73cb84e6ab52dda8a8eccddb4
+      created: 1764073008156
+      modified: 1764073008156
+      sortKey: -1764073008156
+      description: ""
+    children:
+      - url: http://localhost:8081/pedido
+        name: Deletar
+        meta:
+          id: req_62df3b5955b44403be789805daf997f0
+          created: 1764073196824
+          modified: 1764073498999
+          isPrivate: false
+          description: ""
+          sortKey: -1764073196824
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/pedido
+        name: Atualizar
+        meta:
+          id: req_26dcb06db0434ac5bc32bace91991013
+          created: 1764073199866
+          modified: 1764073488117
+          isPrivate: false
+          description: ""
+          sortKey: -1764073199866
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/pedido
+        name: Cadastrar
+        meta:
+          id: req_43a2d40e220440a2b8ef219294af8056
+          created: 1764073202748
+          modified: 1764073482478
+          isPrivate: false
+          description: ""
+          sortKey: -1764073202748
+        method: POST
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/pedido
+        name: Listar
+        meta:
+          id: req_94c3db5f41944d5a9b0b99dcdd2cfa37
+          created: 1764073206160
+          modified: 1764073477145
+          isPrivate: false
+          description: ""
+          sortKey: -1764073206160
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Entrega
+    meta:
+      id: fld_057a28ca4ba1487eba43e1a722128ead
+      created: 1764073017149
+      modified: 1764073017149
+      sortKey: -1764073017149
+      description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_97c2fb51945f6b2f7b084881e43b75f1c25d51d5
+    created: 1764072894665
+    modified: 1764072894665
+environments:
+  name: Base Environment
+  meta:
+    id: env_97c2fb51945f6b2f7b084881e43b75f1c25d51d5
+    created: 1764072894655
+    modified: 1764072894655
+    isPrivate: false
